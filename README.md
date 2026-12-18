@@ -6,8 +6,8 @@
 
 Yazıcını yönet, modelini çiz, dilimle, bas ve telefonundan izle. Hepsi tek panelde, tamamen Türkçe.
 
-[![İndir](https://img.shields.io/badge/IYOTEK%20Panel-İndir-e8632b?style=for-the-badge)](https://github.com/iyo123jd/iyotek-panel/releases/latest)
-[![Beta](https://img.shields.io/badge/Beta-ücretsiz%20lisans-2ea44f?style=for-the-badge)](https://github.com/iyo123jd/iyotek-panel#-beta-dönemi-ücretsiz-lisans)
+[![İndir](https://img.shields.io/badge/IYOTEK%20Panel-İndir-e8632b?style=for-the-badge)](https://github.com/iyotek/iyotek-panel/releases/latest)
+[![Beta](https://img.shields.io/badge/Beta-ücretsiz%20lisans-2ea44f?style=for-the-badge)](https://github.com/iyotek/iyotek-panel#-beta-dönemi-ücretsiz-lisans)
 [![Site](https://img.shields.io/badge/iyotek.xyz-ziyaret%20et-1f6feb?style=for-the-badge)](https://iyotek.xyz)
 
 </div>
@@ -30,7 +30,7 @@ IYOTEK, Türkiye'de 3D baskıyı yabancı programlara ve İngilizce menülere ma
 - 📷 **Kamera denetimi:** beklenmeyen hareketi görünce durdurur, görüntü bilgisayarından çıkmaz
 - 📱 **Mobil uyum:** Android uygulaması, her sayfa telefona uyumlu, ev dışından şifreli bağlantı
 
-👉 **Ayrıntılar ve indirme: [iyo123jd/iyotek-panel](https://github.com/iyo123jd/iyotek-panel)**
+👉 **Ayrıntılar ve indirme: [iyotek/iyotek-panel](https://github.com/iyotek/iyotek-panel)**
 
 ### 🎁 Beta dönemi: ücretsiz lisans
 
